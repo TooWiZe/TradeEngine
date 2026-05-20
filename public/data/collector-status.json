@@ -1,0 +1,9 @@
+{
+  "status": "SUCCESS",
+  "lastRun": "2026-05-20T07:31:03.226Z",
+  "provider": "COINGECKO_READ_ONLY",
+  "fallbackUsed": false,
+  "message": "Read-only market data updated.",
+  "simulationOnly": true,
+  "readOnly": true
+}

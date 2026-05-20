@@ -1,0 +1,10 @@
+{
+  "symbol": "BTC/PHP",
+  "source": "COINGECKO_READ_ONLY",
+  "price": 4767763,
+  "currency": "PHP",
+  "lastUpdated": "2026-05-20T07:31:03.226Z",
+  "simulationOnly": true,
+  "readOnly": true,
+  "warning": "Read-only market reference only. Not an official execution price."
+}
